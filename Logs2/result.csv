@@ -1,0 +1,501 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1763806990481,52,HTTP Request Get characters,200,OK,Thread Group 1-8,text,true,,303142,159,18,18,http://localhost:3001/characters,48,0,33
+1763806990482,51,HTTP Request Get characters,200,OK,Thread Group 1-5,text,true,,303142,159,18,18,http://localhost:3001/characters,47,0,32
+1763806990481,54,HTTP Request Get characters,200,OK,Thread Group 1-7,text,true,,303142,159,18,18,http://localhost:3001/characters,48,0,34
+1763806990481,58,HTTP Request Get characters,200,OK,Thread Group 1-4,text,true,,303142,159,18,18,http://localhost:3001/characters,52,0,33
+1763806990536,5,HTTP Request Get character by id,200,OK,Thread Group 1-7,text,true,,264,251,19,19,http://localhost:3001/character/1,5,0,0
+1763806990539,3,HTTP Request Get character by id,200,OK,Thread Group 1-4,text,true,,264,251,19,19,http://localhost:3001/character/1,3,0,0
+1763806990536,8,HTTP Request Get character by id,200,OK,Thread Group 1-8,text,true,,264,251,19,19,http://localhost:3001/character/1,8,0,0
+1763806990491,53,HTTP Request Get characters,200,OK,Thread Group 1-14,text,true,,303142,159,19,19,http://localhost:3001/characters,46,0,24
+1763806990536,8,HTTP Request Get character by id,200,OK,Thread Group 1-5,text,true,,264,251,19,19,http://localhost:3001/character/1,8,0,0
+1763806990542,5,HTTP Request Create a character,201,Created,Thread Group 1-7,text,true,,277,222,19,19,http://localhost:3001/character,5,0,0
+1763806990542,5,HTTP Request Create a character,201,Created,Thread Group 1-4,text,true,,277,222,19,19,http://localhost:3001/character,5,0,0
+1763806990544,4,HTTP Request Get character by id,200,OK,Thread Group 1-14,text,true,,264,251,19,19,http://localhost:3001/character/1,3,0,0
+1763806990544,4,HTTP Request Create a character,201,Created,Thread Group 1-5,text,true,,277,222,19,19,http://localhost:3001/character,4,0,0
+1763806990544,5,HTTP Request Create a character,201,Created,Thread Group 1-8,text,true,,277,222,20,20,http://localhost:3001/character,5,0,0
+1763806990481,73,HTTP Request Get characters,200,OK,Thread Group 1-2,text,true,,303142,159,20,20,http://localhost:3001/characters,60,0,34
+1763806990548,7,HTTP Request Create a character,201,Created,Thread Group 1-14,text,true,,277,222,20,20,http://localhost:3001/character,7,0,0
+1763806990547,9,HTTP Request Change a character,200,OK,Thread Group 1-7,text,true,,273,227,20,20,http://localhost:3001/character/2,9,0,0
+1763806990548,8,HTTP Request Change a character,200,OK,Thread Group 1-4,text,true,,273,227,20,20,http://localhost:3001/character/2,8,0,0
+1763806990550,6,HTTP Request Change a character,200,OK,Thread Group 1-8,text,true,,273,227,20,20,http://localhost:3001/character/2,6,0,0
+1763806990499,57,HTTP Request Get characters,200,OK,Thread Group 1-15,text,true,,303142,159,20,20,http://localhost:3001/characters,47,0,16
+1763806990549,7,HTTP Request Change a character,200,OK,Thread Group 1-5,text,true,,273,227,20,20,http://localhost:3001/character/2,7,0,0
+1763806990556,4,HTTP Request Change a character,200,OK,Thread Group 1-14,text,true,,273,227,21,21,http://localhost:3001/character/2,4,0,0
+1763806990557,4,HTTP Request Delete a character,200,OK,Thread Group 1-5,text,true,,293,184,21,21,http://localhost:3001/character/102,4,0,0
+1763806990556,5,HTTP Request Get character by id,200,OK,Thread Group 1-2,text,true,,264,251,21,21,http://localhost:3001/character/1,5,0,0
+1763806990557,5,HTTP Request Get character by id,200,OK,Thread Group 1-15,text,true,,264,251,21,21,http://localhost:3001/character/1,5,0,0
+1763806990481,85,HTTP Request Get characters,200,OK,Thread Group 1-6,text,true,,303294,159,20,20,http://localhost:3001/characters,74,0,35
+1763806990562,6,HTTP Request Create a character,201,Created,Thread Group 1-2,text,true,,277,222,20,20,http://localhost:3001/character,6,0,0
+1763806990562,6,HTTP Request Create a character,201,Created,Thread Group 1-15,text,true,,277,222,20,20,http://localhost:3001/character,6,0,0
+1763806990560,8,HTTP Request Delete a character,404,Not Found,Thread Group 1-14,text,false,,273,184,20,20,http://localhost:3001/character/102,8,0,0
+1763806990556,13,HTTP Request Delete a character,404,Not Found,Thread Group 1-8,text,false,,273,184,20,20,http://localhost:3001/character/102,13,0,0
+1763806990556,13,HTTP Request Delete a character,404,Not Found,Thread Group 1-7,text,false,,273,184,20,20,http://localhost:3001/character/102,13,0,0
+1763806990556,14,HTTP Request Delete a character,404,Not Found,Thread Group 1-4,text,false,,273,184,19,19,http://localhost:3001/character/102,14,0,0
+1763806990481,91,HTTP Request Get characters,200,OK,Thread Group 1-1,text,true,,303332,159,17,17,http://localhost:3001/characters,78,0,35
+1763806990568,6,HTTP Request Change a character,200,OK,Thread Group 1-2,text,true,,273,227,17,17,http://localhost:3001/character/2,6,0,0
+1763806990569,5,HTTP Request Change a character,200,OK,Thread Group 1-15,text,true,,273,227,17,17,http://localhost:3001/character/2,5,0,0
+1763806990566,8,HTTP Request Get character by id,200,OK,Thread Group 1-6,text,true,,264,251,17,17,http://localhost:3001/character/1,8,0,0
+1763806990572,3,HTTP Request Get character by id,200,OK,Thread Group 1-1,text,true,,264,251,17,17,http://localhost:3001/character/1,3,0,0
+1763806990482,95,HTTP Request Get characters,200,OK,Thread Group 1-13,text,true,,303295,159,17,17,http://localhost:3001/characters,85,0,34
+1763806990574,9,HTTP Request Delete a character,404,Not Found,Thread Group 1-2,text,false,,273,184,18,18,http://localhost:3001/character/102,9,0,0
+1763806990575,9,HTTP Request Delete a character,404,Not Found,Thread Group 1-15,text,false,,273,184,18,18,http://localhost:3001/character/102,8,0,0
+1763806990575,8,HTTP Request Create a character,201,Created,Thread Group 1-6,text,true,,277,222,18,18,http://localhost:3001/character,8,0,0
+1763806990576,8,HTTP Request Create a character,201,Created,Thread Group 1-1,text,true,,277,222,18,18,http://localhost:3001/character,8,0,0
+1763806990577,8,HTTP Request Get character by id,200,OK,Thread Group 1-13,text,true,,264,251,16,16,http://localhost:3001/character/1,8,0,0
+1763806990481,105,HTTP Request Get characters,200,OK,Thread Group 1-9,text,true,,303371,159,16,16,http://localhost:3001/characters,92,0,36
+1763806990584,4,HTTP Request Change a character,200,OK,Thread Group 1-6,text,true,,273,227,16,16,http://localhost:3001/character/2,4,0,0
+1763806990584,5,HTTP Request Change a character,200,OK,Thread Group 1-1,text,true,,273,227,16,16,http://localhost:3001/character/2,5,0,0
+1763806990585,4,HTTP Request Create a character,201,Created,Thread Group 1-13,text,true,,277,222,17,17,http://localhost:3001/character,4,0,0
+1763806990586,3,HTTP Request Get character by id,200,OK,Thread Group 1-9,text,true,,264,251,17,17,http://localhost:3001/character/1,3,0,0
+1763806990481,110,HTTP Request Get characters,200,OK,Thread Group 1-12,text,true,,303371,159,17,17,http://localhost:3001/characters,98,0,37
+1763806990589,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-6,text,false,,273,184,17,17,http://localhost:3001/character/102,5,0,0
+1763806990589,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-1,text,false,,273,184,17,17,http://localhost:3001/character/102,5,0,0
+1763806990590,5,HTTP Request Create a character,201,Created,Thread Group 1-9,text,true,,277,222,16,16,http://localhost:3001/character,5,0,0
+1763806990591,4,HTTP Request Get character by id,200,OK,Thread Group 1-12,text,true,,264,251,15,15,http://localhost:3001/character/1,4,0,0
+1763806990590,5,HTTP Request Change a character,200,OK,Thread Group 1-13,text,true,,273,227,15,15,http://localhost:3001/character/2,5,0,0
+1763806990514,83,HTTP Request Get characters,200,OK,Thread Group 1-16,text,true,,303447,159,15,15,http://localhost:3001/characters,74,0,3
+1763806990595,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-13,text,false,,273,184,15,15,http://localhost:3001/character/102,4,0,0
+1763806990595,6,HTTP Request Change a character,200,OK,Thread Group 1-9,text,true,,273,227,15,15,http://localhost:3001/character/2,6,0,0
+1763806990595,6,HTTP Request Create a character,201,Created,Thread Group 1-12,text,true,,277,222,15,15,http://localhost:3001/character,6,0,0
+1763806990597,4,HTTP Request Get character by id,200,OK,Thread Group 1-16,text,true,,264,251,15,15,http://localhost:3001/character/1,4,0,0
+1763806990481,125,HTTP Request Get characters,200,OK,Thread Group 1-3,text,true,,303485,159,15,15,http://localhost:3001/characters,112,0,37
+1763806990601,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-9,text,false,,273,184,15,15,http://localhost:3001/character/102,5,0,0
+1763806990601,7,HTTP Request Change a character,200,OK,Thread Group 1-12,text,true,,273,227,14,14,http://localhost:3001/character/2,7,0,0
+1763806990602,7,HTTP Request Create a character,201,Created,Thread Group 1-16,text,true,,277,222,14,14,http://localhost:3001/character,7,0,0
+1763806990481,131,HTTP Request Get characters,200,OK,Thread Group 1-10,text,true,,303523,159,15,15,http://localhost:3001/characters,118,0,37
+1763806990608,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-12,text,false,,273,184,15,15,http://localhost:3001/character/102,4,0,0
+1763806990609,3,HTTP Request Change a character,200,OK,Thread Group 1-16,text,true,,273,227,15,15,http://localhost:3001/character/2,3,0,0
+1763806990606,6,HTTP Request Get character by id,200,OK,Thread Group 1-3,text,true,,264,251,15,15,http://localhost:3001/character/1,6,0,0
+1763806990481,134,HTTP Request Get characters,200,OK,Thread Group 1-11,text,true,,303561,159,14,14,http://localhost:3001/characters,125,0,35
+1763806990612,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-16,text,false,,273,184,14,14,http://localhost:3001/character/102,5,0,0
+1763806990613,4,HTTP Request Create a character,201,Created,Thread Group 1-3,text,true,,277,222,14,14,http://localhost:3001/character,4,0,0
+1763806990612,6,HTTP Request Get character by id,200,OK,Thread Group 1-10,text,true,,264,251,14,14,http://localhost:3001/character/1,5,0,0
+1763806990618,5,HTTP Request Change a character,200,OK,Thread Group 1-3,text,true,,273,227,14,14,http://localhost:3001/character/2,5,0,0
+1763806990618,6,HTTP Request Create a character,201,Created,Thread Group 1-10,text,true,,277,222,14,14,http://localhost:3001/character,6,0,0
+1763806990615,9,HTTP Request Get character by id,200,OK,Thread Group 1-11,text,true,,264,251,14,14,http://localhost:3001/character/1,9,0,0
+1763806990520,104,HTTP Request Get characters,200,OK,Thread Group 1-17,text,true,,303599,159,14,14,http://localhost:3001/characters,92,0,1
+1763806990530,96,HTTP Request Get characters,200,OK,Thread Group 1-18,text,true,,303599,159,14,14,http://localhost:3001/characters,86,0,2
+1763806990624,5,HTTP Request Change a character,200,OK,Thread Group 1-10,text,true,,273,227,14,14,http://localhost:3001/character/2,5,0,0
+1763806990623,6,HTTP Request Delete a character,404,Not Found,Thread Group 1-3,text,false,,273,184,14,14,http://localhost:3001/character/102,6,0,0
+1763806990625,5,HTTP Request Create a character,201,Created,Thread Group 1-11,text,true,,277,222,15,15,http://localhost:3001/character,5,0,0
+1763806990625,6,HTTP Request Get character by id,200,OK,Thread Group 1-17,text,true,,264,251,14,14,http://localhost:3001/character/1,6,0,0
+1763806990626,5,HTTP Request Get character by id,200,OK,Thread Group 1-18,text,true,,264,251,14,14,http://localhost:3001/character/1,5,0,0
+1763806990540,95,HTTP Request Get characters,200,OK,Thread Group 1-19,text,true,,303637,159,14,14,http://localhost:3001/characters,83,0,2
+1763806990630,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-10,text,false,,273,184,14,14,http://localhost:3001/character/102,5,0,0
+1763806990630,5,HTTP Request Change a character,200,OK,Thread Group 1-11,text,true,,273,227,14,14,http://localhost:3001/character/2,5,0,0
+1763806990550,88,HTTP Request Get characters,200,OK,Thread Group 1-20,text,true,,303675,159,13,13,http://localhost:3001/characters,78,0,7
+1763806990636,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-11,text,false,,273,184,14,14,http://localhost:3001/character/102,5,0,0
+1763806990635,7,HTTP Request Get character by id,200,OK,Thread Group 1-19,text,true,,264,251,14,14,http://localhost:3001/character/1,7,0,0
+1763806990639,4,HTTP Request Get character by id,200,OK,Thread Group 1-20,text,true,,264,251,13,13,http://localhost:3001/character/1,4,0,0
+1763806990631,12,HTTP Request Create a character,201,Created,Thread Group 1-17,text,true,,277,222,13,13,http://localhost:3001/character,12,0,0
+1763806990631,13,HTTP Request Create a character,201,Created,Thread Group 1-18,text,true,,277,222,13,13,http://localhost:3001/character,13,0,0
+1763806990560,87,HTTP Request Get characters,200,OK,Thread Group 1-21,text,true,,303713,159,13,13,http://localhost:3001/characters,75,0,3
+1763806990642,6,HTTP Request Create a character,201,Created,Thread Group 1-19,text,true,,277,222,13,13,http://localhost:3001/character,6,0,0
+1763806990643,5,HTTP Request Create a character,201,Created,Thread Group 1-20,text,true,,277,222,13,13,http://localhost:3001/character,5,0,0
+1763806990643,6,HTTP Request Change a character,200,OK,Thread Group 1-17,text,true,,273,227,13,13,http://localhost:3001/character/2,6,0,0
+1763806990644,5,HTTP Request Change a character,200,OK,Thread Group 1-18,text,true,,273,227,14,14,http://localhost:3001/character/2,5,0,0
+1763806990572,78,HTTP Request Get characters,200,OK,Thread Group 1-22,text,true,,303713,159,14,14,http://localhost:3001/characters,68,0,1
+1763806990648,5,HTTP Request Change a character,200,OK,Thread Group 1-19,text,true,,273,227,14,14,http://localhost:3001/character/2,5,0,0
+1763806990648,5,HTTP Request Change a character,200,OK,Thread Group 1-20,text,true,,273,227,14,14,http://localhost:3001/character/2,5,0,0
+1763806990649,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-17,text,false,,273,184,14,14,http://localhost:3001/character/102,5,0,0
+1763806990649,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-18,text,false,,273,184,14,14,http://localhost:3001/character/102,5,0,0
+1763806990651,4,HTTP Request Get character by id,200,OK,Thread Group 1-22,text,true,,264,251,14,14,http://localhost:3001/character/1,4,0,0
+1763806990648,7,HTTP Request Get character by id,200,OK,Thread Group 1-21,text,true,,264,251,14,14,http://localhost:3001/character/1,7,0,0
+1763806990581,76,HTTP Request Get characters,200,OK,Thread Group 1-23,text,true,,303789,159,12,12,http://localhost:3001/characters,66,0,2
+1763806990653,6,HTTP Request Delete a character,404,Not Found,Thread Group 1-19,text,false,,273,184,12,12,http://localhost:3001/character/102,6,0,0
+1763806990654,6,HTTP Request Delete a character,404,Not Found,Thread Group 1-20,text,false,,273,184,12,12,http://localhost:3001/character/102,6,0,0
+1763806990656,5,HTTP Request Create a character,201,Created,Thread Group 1-21,text,true,,277,222,11,11,http://localhost:3001/character,4,0,0
+1763806990656,5,HTTP Request Create a character,201,Created,Thread Group 1-22,text,true,,277,222,11,11,http://localhost:3001/character,5,0,0
+1763806990657,5,HTTP Request Get character by id,200,OK,Thread Group 1-23,text,true,,264,251,11,11,http://localhost:3001/character/1,5,0,0
+1763806990590,75,HTTP Request Get characters,200,OK,Thread Group 1-24,text,true,,303865,159,11,11,http://localhost:3001/characters,62,0,2
+1763806990661,5,HTTP Request Change a character,200,OK,Thread Group 1-21,text,true,,273,227,11,11,http://localhost:3001/character/2,5,0,0
+1763806990661,6,HTTP Request Change a character,200,OK,Thread Group 1-22,text,true,,273,227,11,11,http://localhost:3001/character/2,6,0,0
+1763806990662,5,HTTP Request Create a character,201,Created,Thread Group 1-23,text,true,,277,222,11,11,http://localhost:3001/character,5,0,0
+1763806990601,69,HTTP Request Get characters,200,OK,Thread Group 1-25,text,true,,303865,159,12,12,http://localhost:3001/characters,58,0,2
+1763806990667,7,HTTP Request Delete a character,404,Not Found,Thread Group 1-21,text,false,,273,184,12,12,http://localhost:3001/character/102,7,0,0
+1763806990667,7,HTTP Request Delete a character,404,Not Found,Thread Group 1-22,text,false,,273,184,12,12,http://localhost:3001/character/102,7,0,0
+1763806990667,8,HTTP Request Change a character,200,OK,Thread Group 1-23,text,true,,273,227,11,11,http://localhost:3001/character/2,8,0,0
+1763806990665,10,HTTP Request Get character by id,200,OK,Thread Group 1-24,text,true,,264,251,10,10,http://localhost:3001/character/1,10,0,0
+1763806990670,6,HTTP Request Get character by id,200,OK,Thread Group 1-25,text,true,,264,251,10,10,http://localhost:3001/character/1,6,0,0
+1763806990610,67,HTTP Request Get characters,200,OK,Thread Group 1-26,text,true,,303941,159,10,10,http://localhost:3001/characters,55,0,2
+1763806990675,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-23,text,false,,273,184,11,11,http://localhost:3001/character/102,4,0,0
+1763806990675,4,HTTP Request Create a character,201,Created,Thread Group 1-24,text,true,,277,222,11,11,http://localhost:3001/character,4,0,0
+1763806990676,4,HTTP Request Create a character,201,Created,Thread Group 1-25,text,true,,277,222,10,10,http://localhost:3001/character,4,0,0
+1763806990677,3,HTTP Request Get character by id,200,OK,Thread Group 1-26,text,true,,264,251,10,10,http://localhost:3001/character/1,3,0,0
+1763806990620,62,HTTP Request Get characters,200,OK,Thread Group 1-27,text,true,,303979,159,10,10,http://localhost:3001/characters,53,0,1
+1763806990680,5,HTTP Request Change a character,200,OK,Thread Group 1-25,text,true,,273,227,10,10,http://localhost:3001/character/2,5,0,0
+1763806990680,5,HTTP Request Change a character,200,OK,Thread Group 1-24,text,true,,273,227,10,10,http://localhost:3001/character/2,5,0,0
+1763806990681,5,HTTP Request Create a character,201,Created,Thread Group 1-26,text,true,,277,222,10,10,http://localhost:3001/character,5,0,0
+1763806990682,4,HTTP Request Get character by id,200,OK,Thread Group 1-27,text,true,,264,251,10,10,http://localhost:3001/character/1,4,0,0
+1763806990631,57,HTTP Request Get characters,200,OK,Thread Group 1-28,text,true,,303979,159,10,10,http://localhost:3001/characters,47,0,3
+1763806990686,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-24,text,false,,273,184,11,11,http://localhost:3001/character/102,5,0,0
+1763806990686,6,HTTP Request Change a character,200,OK,Thread Group 1-26,text,true,,273,227,11,11,http://localhost:3001/character/2,6,0,0
+1763806990686,6,HTTP Request Delete a character,404,Not Found,Thread Group 1-25,text,false,,273,184,11,11,http://localhost:3001/character/102,6,0,0
+1763806990687,5,HTTP Request Create a character,201,Created,Thread Group 1-27,text,true,,277,222,9,9,http://localhost:3001/character,5,0,0
+1763806990688,5,HTTP Request Get character by id,200,OK,Thread Group 1-28,text,true,,264,251,9,9,http://localhost:3001/character/1,5,0,0
+1763806990640,54,HTTP Request Get characters,200,OK,Thread Group 1-29,text,true,,304055,159,9,9,http://localhost:3001/characters,44,0,3
+1763806990692,6,HTTP Request Delete a character,404,Not Found,Thread Group 1-26,text,false,,273,184,9,9,http://localhost:3001/character/102,6,0,0
+1763806990693,5,HTTP Request Change a character,200,OK,Thread Group 1-27,text,true,,273,227,9,9,http://localhost:3001/character/2,5,0,0
+1763806990693,5,HTTP Request Create a character,201,Created,Thread Group 1-28,text,true,,277,222,9,9,http://localhost:3001/character,5,0,0
+1763806990695,4,HTTP Request Get character by id,200,OK,Thread Group 1-29,text,true,,264,251,8,8,http://localhost:3001/character/1,4,0,0
+1763806990650,51,HTTP Request Get characters,200,OK,Thread Group 1-30,text,true,,304093,159,9,9,http://localhost:3001/characters,40,0,1
+1763806990699,6,HTTP Request Delete a character,404,Not Found,Thread Group 1-27,text,false,,273,184,9,9,http://localhost:3001/character/102,6,0,0
+1763806990699,6,HTTP Request Change a character,200,OK,Thread Group 1-28,text,true,,273,227,9,9,http://localhost:3001/character/2,6,0,0
+1763806990700,6,HTTP Request Create a character,201,Created,Thread Group 1-29,text,true,,277,222,8,8,http://localhost:3001/character,5,0,0
+1763806990701,5,HTTP Request Get character by id,200,OK,Thread Group 1-30,text,true,,264,251,8,8,http://localhost:3001/character/1,5,0,0
+1763806990660,47,HTTP Request Get characters,200,OK,Thread Group 1-31,text,true,,304131,159,8,8,http://localhost:3001/characters,36,0,2
+1763806990705,7,HTTP Request Delete a character,404,Not Found,Thread Group 1-28,text,false,,273,184,9,9,http://localhost:3001/character/102,7,0,0
+1763806990706,6,HTTP Request Change a character,200,OK,Thread Group 1-29,text,true,,273,227,9,9,http://localhost:3001/character/2,6,0,0
+1763806990706,6,HTTP Request Create a character,201,Created,Thread Group 1-30,text,true,,277,222,9,9,http://localhost:3001/character,6,0,0
+1763806990708,5,HTTP Request Get character by id,200,OK,Thread Group 1-31,text,true,,264,251,8,8,http://localhost:3001/character/1,5,0,0
+1763806990670,44,HTTP Request Get characters,200,OK,Thread Group 1-32,text,true,,304169,159,8,8,http://localhost:3001/characters,34,0,2
+1763806990712,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-29,text,false,,273,184,8,8,http://localhost:3001/character/102,5,0,0
+1763806990713,4,HTTP Request Change a character,200,OK,Thread Group 1-30,text,true,,273,227,7,7,http://localhost:3001/character/2,4,0,0
+1763806990713,5,HTTP Request Create a character,201,Created,Thread Group 1-31,text,true,,277,222,7,7,http://localhost:3001/character,5,0,0
+1763806990714,4,HTTP Request Get character by id,200,OK,Thread Group 1-32,text,true,,264,251,7,7,http://localhost:3001/character/1,4,0,0
+1763806990679,41,HTTP Request Get characters,200,OK,Thread Group 1-33,text,true,,304207,159,8,8,http://localhost:3001/characters,32,0,2
+1763806990718,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-30,text,false,,273,184,8,8,http://localhost:3001/character/102,5,0,0
+1763806990718,6,HTTP Request Change a character,200,OK,Thread Group 1-31,text,true,,273,227,7,7,http://localhost:3001/character/2,6,0,0
+1763806990718,6,HTTP Request Create a character,201,Created,Thread Group 1-32,text,true,,277,222,7,7,http://localhost:3001/character,6,0,0
+1763806990720,4,HTTP Request Get character by id,200,OK,Thread Group 1-33,text,true,,264,251,7,7,http://localhost:3001/character/1,4,0,0
+1763806990690,37,HTTP Request Get characters,200,OK,Thread Group 1-34,text,true,,304245,159,7,7,http://localhost:3001/characters,26,0,3
+1763806990724,6,HTTP Request Delete a character,404,Not Found,Thread Group 1-31,text,false,,273,184,8,8,http://localhost:3001/character/102,6,0,0
+1763806990724,7,HTTP Request Change a character,200,OK,Thread Group 1-32,text,true,,273,227,8,8,http://localhost:3001/character/2,7,0,0
+1763806990725,6,HTTP Request Create a character,201,Created,Thread Group 1-33,text,true,,277,222,7,7,http://localhost:3001/character,6,0,0
+1763806990727,4,HTTP Request Get character by id,200,OK,Thread Group 1-34,text,true,,264,251,7,7,http://localhost:3001/character/1,4,0,0
+1763806990700,33,HTTP Request Get characters,200,OK,Thread Group 1-35,text,true,,304283,159,7,7,http://localhost:3001/characters,22,0,2
+1763806990731,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-32,text,false,,273,184,7,7,http://localhost:3001/character/102,5,0,0
+1763806990732,4,HTTP Request Change a character,200,OK,Thread Group 1-33,text,true,,273,227,7,7,http://localhost:3001/character/2,4,0,0
+1763806990732,5,HTTP Request Create a character,201,Created,Thread Group 1-34,text,true,,277,222,7,7,http://localhost:3001/character,5,0,0
+1763806990733,4,HTTP Request Get character by id,200,OK,Thread Group 1-35,text,true,,264,251,6,6,http://localhost:3001/character/1,4,0,0
+1763806990709,30,HTTP Request Get characters,200,OK,Thread Group 1-36,text,true,,304321,159,6,6,http://localhost:3001/characters,20,0,2
+1763806990736,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-33,text,false,,273,184,6,6,http://localhost:3001/character/102,3,0,0
+1763806990737,2,HTTP Request Change a character,200,OK,Thread Group 1-34,text,true,,273,227,6,6,http://localhost:3001/character/2,2,0,0
+1763806990737,3,HTTP Request Create a character,201,Created,Thread Group 1-35,text,true,,277,222,6,6,http://localhost:3001/character,3,0,0
+1763806990719,22,HTTP Request Get characters,200,OK,Thread Group 1-37,text,true,,304359,159,6,6,http://localhost:3001/characters,16,0,2
+1763806990740,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-34,text,false,,273,184,6,6,http://localhost:3001/character/102,5,0,0
+1763806990740,5,HTTP Request Change a character,200,OK,Thread Group 1-35,text,true,,273,227,6,6,http://localhost:3001/character/2,5,0,0
+1763806990742,5,HTTP Request Get character by id,200,OK,Thread Group 1-37,text,true,,264,251,5,5,http://localhost:3001/character/1,5,0,0
+1763806990739,8,HTTP Request Get character by id,200,OK,Thread Group 1-36,text,true,,264,251,5,5,http://localhost:3001/character/1,8,0,0
+1763806990730,18,HTTP Request Get characters,200,OK,Thread Group 1-38,text,true,,304435,159,5,5,http://localhost:3001/characters,14,0,3
+1763806990749,2,HTTP Request Get character by id,200,OK,Thread Group 1-38,text,true,,264,251,6,6,http://localhost:3001/character/1,2,0,0
+1763806990745,7,HTTP Request Delete a character,404,Not Found,Thread Group 1-35,text,false,,273,184,6,6,http://localhost:3001/character/102,7,0,0
+1763806990747,5,HTTP Request Create a character,201,Created,Thread Group 1-36,text,true,,277,222,6,6,http://localhost:3001/character,5,0,0
+1763806990747,5,HTTP Request Create a character,201,Created,Thread Group 1-37,text,true,,277,222,6,6,http://localhost:3001/character,5,0,0
+1763806990751,3,HTTP Request Create a character,201,Created,Thread Group 1-38,text,true,,277,222,5,5,http://localhost:3001/character,3,0,0
+1763806990740,15,HTTP Request Get characters,200,OK,Thread Group 1-39,text,true,,304435,159,5,5,http://localhost:3001/characters,11,0,2
+1763806990753,4,HTTP Request Change a character,200,OK,Thread Group 1-37,text,true,,273,227,5,5,http://localhost:3001/character/2,4,0,0
+1763806990753,4,HTTP Request Change a character,200,OK,Thread Group 1-36,text,true,,273,227,5,5,http://localhost:3001/character/2,4,0,0
+1763806990754,3,HTTP Request Change a character,200,OK,Thread Group 1-38,text,true,,273,227,5,5,http://localhost:3001/character/2,3,0,0
+1763806990755,4,HTTP Request Get character by id,200,OK,Thread Group 1-39,text,true,,264,251,6,6,http://localhost:3001/character/1,4,0,0
+1763806990757,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-37,text,false,,273,184,6,6,http://localhost:3001/character/102,3,0,0
+1763806990757,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-36,text,false,,273,184,5,5,http://localhost:3001/character/102,5,0,0
+1763806990749,13,HTTP Request Get characters,200,OK,Thread Group 1-40,text,true,,304549,159,4,4,http://localhost:3001/characters,8,0,3
+1763806990758,5,HTTP Request Delete a character,404,Not Found,Thread Group 1-38,text,false,,273,184,4,4,http://localhost:3001/character/102,5,0,0
+1763806990760,3,HTTP Request Create a character,201,Created,Thread Group 1-39,text,true,,277,222,4,4,http://localhost:3001/character,3,0,0
+1763806990763,3,HTTP Request Get character by id,200,OK,Thread Group 1-40,text,true,,264,251,3,3,http://localhost:3001/character/1,3,0,0
+1763806990763,4,HTTP Request Change a character,200,OK,Thread Group 1-39,text,true,,273,227,3,3,http://localhost:3001/character/2,4,0,0
+1763806990766,2,HTTP Request Create a character,201,Created,Thread Group 1-40,text,true,,277,222,3,3,http://localhost:3001/character,2,0,0
+1763806990767,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-39,text,false,,273,184,3,3,http://localhost:3001/character/102,1,0,0
+1763806990760,9,HTTP Request Get characters,200,OK,Thread Group 1-41,text,true,,304587,159,2,2,http://localhost:3001/characters,6,0,2
+1763806990768,2,HTTP Request Change a character,200,OK,Thread Group 1-40,text,true,,273,227,3,3,http://localhost:3001/character/2,2,0,0
+1763806990769,1,HTTP Request Get character by id,200,OK,Thread Group 1-41,text,true,,264,251,3,3,http://localhost:3001/character/1,1,0,0
+1763806990770,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-40,text,false,,273,184,3,3,http://localhost:3001/character/102,1,0,0
+1763806990771,1,HTTP Request Create a character,201,Created,Thread Group 1-41,text,true,,277,222,3,3,http://localhost:3001/character,1,0,0
+1763806990772,1,HTTP Request Change a character,200,OK,Thread Group 1-41,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806990773,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-41,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806990771,12,HTTP Request Get characters,200,OK,Thread Group 1-42,text,true,,304663,159,2,2,http://localhost:3001/characters,7,0,1
+1763806990783,1,HTTP Request Get character by id,200,OK,Thread Group 1-42,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990784,3,HTTP Request Create a character,201,Created,Thread Group 1-42,text,true,,277,222,2,2,http://localhost:3001/character,3,0,0
+1763806990787,2,HTTP Request Change a character,200,OK,Thread Group 1-42,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806990781,9,HTTP Request Get characters,200,OK,Thread Group 1-43,text,true,,304663,159,3,3,http://localhost:3001/characters,6,0,1
+1763806990789,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-42,text,false,,273,184,3,3,http://localhost:3001/character/102,2,0,0
+1763806990790,1,HTTP Request Get character by id,200,OK,Thread Group 1-43,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990792,1,HTTP Request Create a character,201,Created,Thread Group 1-43,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990793,3,HTTP Request Change a character,200,OK,Thread Group 1-43,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806990796,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-43,text,false,,273,184,2,2,http://localhost:3001/character/102,3,0,0
+1763806990790,9,HTTP Request Get characters,200,OK,Thread Group 1-44,text,true,,304739,159,2,2,http://localhost:3001/characters,6,0,1
+1763806990799,2,HTTP Request Get character by id,200,OK,Thread Group 1-44,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990801,1,HTTP Request Create a character,201,Created,Thread Group 1-44,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990802,2,HTTP Request Change a character,200,OK,Thread Group 1-44,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806990804,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-44,text,false,,273,184,2,2,http://localhost:3001/character/102,3,0,0
+1763806990800,13,HTTP Request Get characters,200,OK,Thread Group 1-45,text,true,,304777,159,2,2,http://localhost:3001/characters,7,0,2
+1763806990813,3,HTTP Request Get character by id,200,OK,Thread Group 1-45,text,true,,264,251,2,2,http://localhost:3001/character/1,3,0,0
+1763806990817,1,HTTP Request Create a character,201,Created,Thread Group 1-45,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990811,8,HTTP Request Get characters,200,OK,Thread Group 1-46,text,true,,304777,159,3,3,http://localhost:3001/characters,5,0,1
+1763806990819,1,HTTP Request Change a character,200,OK,Thread Group 1-45,text,true,,273,227,3,3,http://localhost:3001/character/2,1,0,0
+1763806990819,1,HTTP Request Get character by id,200,OK,Thread Group 1-46,text,true,,264,251,3,3,http://localhost:3001/character/1,1,0,0
+1763806990820,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-45,text,false,,273,184,3,3,http://localhost:3001/character/102,1,0,0
+1763806990820,1,HTTP Request Create a character,201,Created,Thread Group 1-46,text,true,,277,222,3,3,http://localhost:3001/character,1,0,0
+1763806990822,3,HTTP Request Change a character,200,OK,Thread Group 1-46,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806990825,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-46,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806990820,8,HTTP Request Get characters,200,OK,Thread Group 1-47,text,true,,304853,159,1,1,http://localhost:3001/characters,5,0,1
+1763806990828,1,HTTP Request Get character by id,200,OK,Thread Group 1-47,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806990830,0,HTTP Request Create a character,201,Created,Thread Group 1-47,text,true,,277,222,2,2,http://localhost:3001/character,0,0,0
+1763806990831,1,HTTP Request Change a character,200,OK,Thread Group 1-47,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806990832,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-47,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806990830,10,HTTP Request Get characters,200,OK,Thread Group 1-48,text,true,,304891,159,2,2,http://localhost:3001/characters,6,0,1
+1763806990841,1,HTTP Request Get character by id,200,OK,Thread Group 1-48,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990842,1,HTTP Request Create a character,201,Created,Thread Group 1-48,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990843,3,HTTP Request Change a character,200,OK,Thread Group 1-48,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806990846,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-48,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806990840,11,HTTP Request Get characters,200,OK,Thread Group 1-49,text,true,,304929,159,2,2,http://localhost:3001/characters,6,0,2
+1763806990851,1,HTTP Request Get character by id,200,OK,Thread Group 1-49,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990852,3,HTTP Request Create a character,201,Created,Thread Group 1-49,text,true,,277,222,2,2,http://localhost:3001/character,3,0,0
+1763806990856,1,HTTP Request Change a character,200,OK,Thread Group 1-49,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806990850,10,HTTP Request Get characters,200,OK,Thread Group 1-50,text,true,,304929,159,3,3,http://localhost:3001/characters,5,0,1
+1763806990858,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-49,text,false,,273,184,3,3,http://localhost:3001/character/102,3,0,0
+1763806990860,2,HTTP Request Get character by id,200,OK,Thread Group 1-50,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806990862,6,HTTP Request Create a character,201,Created,Thread Group 1-50,text,true,,277,222,2,2,http://localhost:3001/character,5,0,0
+1763806990868,1,HTTP Request Change a character,200,OK,Thread Group 1-50,text,true,,273,227,3,3,http://localhost:3001/character/2,1,0,0
+1763806990859,10,HTTP Request Get characters,200,OK,Thread Group 1-51,text,true,,304967,159,3,3,http://localhost:3001/characters,6,0,2
+1763806990870,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-50,text,false,,273,184,3,3,http://localhost:3001/character/102,1,0,0
+1763806990870,1,HTTP Request Get character by id,200,OK,Thread Group 1-51,text,true,,264,251,3,3,http://localhost:3001/character/1,1,0,0
+1763806990871,2,HTTP Request Create a character,201,Created,Thread Group 1-51,text,true,,277,222,2,2,http://localhost:3001/character,2,0,0
+1763806990873,3,HTTP Request Change a character,200,OK,Thread Group 1-51,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806990876,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-51,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806990869,9,HTTP Request Get characters,200,OK,Thread Group 1-52,text,true,,305043,159,2,2,http://localhost:3001/characters,7,0,2
+1763806990879,1,HTTP Request Get character by id,200,OK,Thread Group 1-52,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990880,1,HTTP Request Create a character,201,Created,Thread Group 1-52,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990881,4,HTTP Request Change a character,200,OK,Thread Group 1-52,text,true,,273,227,2,2,http://localhost:3001/character/2,4,0,0
+1763806990885,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-52,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806990879,9,HTTP Request Get characters,200,OK,Thread Group 1-53,text,true,,305081,159,2,2,http://localhost:3001/characters,6,0,2
+1763806990888,1,HTTP Request Get character by id,200,OK,Thread Group 1-53,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806990889,1,HTTP Request Create a character,201,Created,Thread Group 1-53,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990890,2,HTTP Request Change a character,200,OK,Thread Group 1-53,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806990892,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-53,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806990890,9,HTTP Request Get characters,200,OK,Thread Group 1-54,text,true,,305119,159,1,1,http://localhost:3001/characters,6,0,1
+1763806990899,1,HTTP Request Get character by id,200,OK,Thread Group 1-54,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990900,1,HTTP Request Create a character,201,Created,Thread Group 1-54,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990901,1,HTTP Request Change a character,200,OK,Thread Group 1-54,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806990902,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-54,text,false,,273,184,2,2,http://localhost:3001/character/102,4,0,0
+1763806990900,8,HTTP Request Get characters,200,OK,Thread Group 1-55,text,true,,305157,159,1,1,http://localhost:3001/characters,5,0,1
+1763806990909,1,HTTP Request Get character by id,200,OK,Thread Group 1-55,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990910,1,HTTP Request Create a character,201,Created,Thread Group 1-55,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990911,4,HTTP Request Change a character,200,OK,Thread Group 1-55,text,true,,273,227,2,2,http://localhost:3001/character/2,4,0,0
+1763806990915,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-55,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806990909,9,HTTP Request Get characters,200,OK,Thread Group 1-56,text,true,,305195,159,2,2,http://localhost:3001/characters,5,0,2
+1763806990919,1,HTTP Request Get character by id,200,OK,Thread Group 1-56,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990920,1,HTTP Request Create a character,201,Created,Thread Group 1-56,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990921,4,HTTP Request Change a character,200,OK,Thread Group 1-56,text,true,,273,227,2,2,http://localhost:3001/character/2,4,0,0
+1763806990925,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-56,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806990919,8,HTTP Request Get characters,200,OK,Thread Group 1-57,text,true,,305233,159,1,1,http://localhost:3001/characters,6,0,1
+1763806990928,1,HTTP Request Get character by id,200,OK,Thread Group 1-57,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806990929,1,HTTP Request Create a character,201,Created,Thread Group 1-57,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990930,1,HTTP Request Change a character,200,OK,Thread Group 1-57,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806990931,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-57,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806990930,12,HTTP Request Get characters,200,OK,Thread Group 1-58,text,true,,305271,159,2,2,http://localhost:3001/characters,5,0,1
+1763806990942,1,HTTP Request Get character by id,200,OK,Thread Group 1-58,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990944,3,HTTP Request Create a character,201,Created,Thread Group 1-58,text,true,,277,222,2,2,http://localhost:3001/character,3,0,0
+1763806990947,2,HTTP Request Change a character,200,OK,Thread Group 1-58,text,true,,273,227,3,3,http://localhost:3001/character/2,2,0,0
+1763806990950,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-58,text,false,,273,184,3,3,http://localhost:3001/character/102,1,0,0
+1763806990941,11,HTTP Request Get characters,200,OK,Thread Group 1-59,text,true,,305271,159,3,3,http://localhost:3001/characters,6,0,2
+1763806990952,1,HTTP Request Get character by id,200,OK,Thread Group 1-59,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990953,4,HTTP Request Create a character,201,Created,Thread Group 1-59,text,true,,277,222,2,2,http://localhost:3001/character,4,0,0
+1763806990957,2,HTTP Request Change a character,200,OK,Thread Group 1-59,text,true,,273,227,3,3,http://localhost:3001/character/2,2,0,0
+1763806990949,12,HTTP Request Get characters,200,OK,Thread Group 1-60,text,true,,305309,159,3,3,http://localhost:3001/characters,8,0,2
+1763806990959,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-59,text,false,,273,184,3,3,http://localhost:3001/character/102,2,0,0
+1763806990961,1,HTTP Request Get character by id,200,OK,Thread Group 1-60,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990962,3,HTTP Request Create a character,201,Created,Thread Group 1-60,text,true,,277,222,2,2,http://localhost:3001/character,3,0,0
+1763806990965,1,HTTP Request Change a character,200,OK,Thread Group 1-60,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806990959,8,HTTP Request Get characters,200,OK,Thread Group 1-61,text,true,,305347,159,2,2,http://localhost:3001/characters,5,0,2
+1763806990966,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-60,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806990967,1,HTTP Request Get character by id,200,OK,Thread Group 1-61,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990968,1,HTTP Request Create a character,201,Created,Thread Group 1-61,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990969,1,HTTP Request Change a character,200,OK,Thread Group 1-61,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806990970,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-61,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806990969,9,HTTP Request Get characters,200,OK,Thread Group 1-62,text,true,,305423,159,1,1,http://localhost:3001/characters,5,0,2
+1763806990978,1,HTTP Request Get character by id,200,OK,Thread Group 1-62,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806990979,1,HTTP Request Create a character,201,Created,Thread Group 1-62,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990980,2,HTTP Request Change a character,200,OK,Thread Group 1-62,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806990982,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-62,text,false,,273,184,2,2,http://localhost:3001/character/102,4,0,0
+1763806990980,8,HTTP Request Get characters,200,OK,Thread Group 1-63,text,true,,305461,159,1,1,http://localhost:3001/characters,6,0,1
+1763806990989,1,HTTP Request Get character by id,200,OK,Thread Group 1-63,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806990990,1,HTTP Request Create a character,201,Created,Thread Group 1-63,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806990991,1,HTTP Request Change a character,200,OK,Thread Group 1-63,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806990992,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-63,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806990990,9,HTTP Request Get characters,200,OK,Thread Group 1-64,text,true,,305499,159,2,2,http://localhost:3001/characters,6,0,1
+1763806990999,1,HTTP Request Get character by id,200,OK,Thread Group 1-64,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991000,2,HTTP Request Create a character,201,Created,Thread Group 1-64,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991002,3,HTTP Request Change a character,200,OK,Thread Group 1-64,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991005,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-64,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806990999,8,HTTP Request Get characters,200,OK,Thread Group 1-65,text,true,,305537,159,2,2,http://localhost:3001/characters,5,0,1
+1763806991007,1,HTTP Request Get character by id,200,OK,Thread Group 1-65,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806991009,1,HTTP Request Create a character,201,Created,Thread Group 1-65,text,true,,277,222,1,1,http://localhost:3001/character,1,0,0
+1763806991010,1,HTTP Request Change a character,200,OK,Thread Group 1-65,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991011,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-65,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991010,8,HTTP Request Get characters,200,OK,Thread Group 1-66,text,true,,305575,159,1,1,http://localhost:3001/characters,6,0,1
+1763806991019,1,HTTP Request Get character by id,200,OK,Thread Group 1-66,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806991020,1,HTTP Request Create a character,201,Created,Thread Group 1-66,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991021,1,HTTP Request Change a character,200,OK,Thread Group 1-66,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991022,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-66,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991020,10,HTTP Request Get characters,200,OK,Thread Group 1-67,text,true,,305613,159,2,2,http://localhost:3001/characters,6,0,2
+1763806991030,2,HTTP Request Get character by id,200,OK,Thread Group 1-67,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991032,4,HTTP Request Create a character,201,Created,Thread Group 1-67,text,true,,277,222,2,2,http://localhost:3001/character,4,0,0
+1763806991036,2,HTTP Request Change a character,200,OK,Thread Group 1-67,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806991030,9,HTTP Request Get characters,200,OK,Thread Group 1-68,text,true,,305613,159,3,3,http://localhost:3001/characters,5,0,1
+1763806991038,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-67,text,false,,273,184,3,3,http://localhost:3001/character/102,2,0,0
+1763806991039,1,HTTP Request Get character by id,200,OK,Thread Group 1-68,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991040,1,HTTP Request Create a character,201,Created,Thread Group 1-68,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991041,5,HTTP Request Change a character,200,OK,Thread Group 1-68,text,true,,273,227,2,2,http://localhost:3001/character/2,5,0,0
+1763806991046,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-68,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806991039,10,HTTP Request Get characters,200,OK,Thread Group 1-69,text,true,,305689,159,2,2,http://localhost:3001/characters,7,0,2
+1763806991049,1,HTTP Request Get character by id,200,OK,Thread Group 1-69,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991050,1,HTTP Request Create a character,201,Created,Thread Group 1-69,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991052,3,HTTP Request Change a character,200,OK,Thread Group 1-69,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991055,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-69,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991049,9,HTTP Request Get characters,200,OK,Thread Group 1-70,text,true,,305727,159,1,1,http://localhost:3001/characters,5,0,2
+1763806991058,1,HTTP Request Get character by id,200,OK,Thread Group 1-70,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806991059,1,HTTP Request Create a character,201,Created,Thread Group 1-70,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991060,2,HTTP Request Change a character,200,OK,Thread Group 1-70,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806991062,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-70,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991060,9,HTTP Request Get characters,200,OK,Thread Group 1-71,text,true,,305765,159,2,2,http://localhost:3001/characters,6,0,1
+1763806991069,1,HTTP Request Get character by id,200,OK,Thread Group 1-71,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991071,1,HTTP Request Create a character,201,Created,Thread Group 1-71,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991072,1,HTTP Request Change a character,200,OK,Thread Group 1-71,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991073,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-71,text,false,,273,184,2,2,http://localhost:3001/character/102,3,0,0
+1763806991070,9,HTTP Request Get characters,200,OK,Thread Group 1-72,text,true,,305803,159,2,2,http://localhost:3001/characters,6,0,1
+1763806991079,2,HTTP Request Get character by id,200,OK,Thread Group 1-72,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991081,1,HTTP Request Create a character,201,Created,Thread Group 1-72,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991082,3,HTTP Request Change a character,200,OK,Thread Group 1-72,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991085,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-72,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991079,9,HTTP Request Get characters,200,OK,Thread Group 1-73,text,true,,305841,159,1,1,http://localhost:3001/characters,5,0,1
+1763806991088,1,HTTP Request Get character by id,200,OK,Thread Group 1-73,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806991089,1,HTTP Request Create a character,201,Created,Thread Group 1-73,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991090,1,HTTP Request Change a character,200,OK,Thread Group 1-73,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991091,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-73,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991090,9,HTTP Request Get characters,200,OK,Thread Group 1-74,text,true,,305879,159,1,1,http://localhost:3001/characters,5,0,1
+1763806991099,1,HTTP Request Get character by id,200,OK,Thread Group 1-74,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991100,1,HTTP Request Create a character,201,Created,Thread Group 1-74,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991101,5,HTTP Request Change a character,200,OK,Thread Group 1-74,text,true,,273,227,2,2,http://localhost:3001/character/2,5,0,0
+1763806991106,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-74,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991099,10,HTTP Request Get characters,200,OK,Thread Group 1-75,text,true,,305917,159,2,2,http://localhost:3001/characters,6,0,2
+1763806991109,2,HTTP Request Get character by id,200,OK,Thread Group 1-75,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991111,1,HTTP Request Create a character,201,Created,Thread Group 1-75,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991112,3,HTTP Request Change a character,200,OK,Thread Group 1-75,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991109,9,HTTP Request Get characters,200,OK,Thread Group 1-76,text,true,,305955,159,2,2,http://localhost:3001/characters,6,0,1
+1763806991116,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-75,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806991118,1,HTTP Request Get character by id,200,OK,Thread Group 1-76,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806991119,2,HTTP Request Create a character,201,Created,Thread Group 1-76,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991121,1,HTTP Request Change a character,200,OK,Thread Group 1-76,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991122,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-76,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991120,10,HTTP Request Get characters,200,OK,Thread Group 1-77,text,true,,305993,159,2,2,http://localhost:3001/characters,6,0,1
+1763806991131,1,HTTP Request Get character by id,200,OK,Thread Group 1-77,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991132,2,HTTP Request Create a character,201,Created,Thread Group 1-77,text,true,,277,222,2,2,http://localhost:3001/character,2,0,0
+1763806991134,3,HTTP Request Change a character,200,OK,Thread Group 1-77,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991137,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-77,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991130,17,HTTP Request Get characters,200,OK,Thread Group 1-78,text,true,,306031,159,2,2,http://localhost:3001/characters,7,0,1
+1763806991147,5,HTTP Request Get character by id,200,OK,Thread Group 1-78,text,true,,264,251,3,3,http://localhost:3001/character/1,5,0,0
+1763806991152,4,HTTP Request Create a character,201,Created,Thread Group 1-78,text,true,,277,222,3,3,http://localhost:3001/character,4,0,0
+1763806991140,17,HTTP Request Get characters,200,OK,Thread Group 1-79,text,true,,306031,159,3,3,http://localhost:3001/characters,12,0,2
+1763806991156,1,HTTP Request Change a character,200,OK,Thread Group 1-78,text,true,,273,227,3,3,http://localhost:3001/character/2,1,0,0
+1763806991157,2,HTTP Request Get character by id,200,OK,Thread Group 1-79,text,true,,264,251,3,3,http://localhost:3001/character/1,2,0,0
+1763806991149,10,HTTP Request Get characters,200,OK,Thread Group 1-80,text,true,,306031,159,3,3,http://localhost:3001/characters,6,0,2
+1763806991157,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-78,text,false,,273,184,3,3,http://localhost:3001/character/102,2,0,0
+1763806991159,1,HTTP Request Create a character,201,Created,Thread Group 1-79,text,true,,277,222,3,3,http://localhost:3001/character,1,0,0
+1763806991159,1,HTTP Request Get character by id,200,OK,Thread Group 1-80,text,true,,264,251,3,3,http://localhost:3001/character/1,1,0,0
+1763806991160,1,HTTP Request Change a character,200,OK,Thread Group 1-79,text,true,,273,227,3,3,http://localhost:3001/character/2,1,0,0
+1763806991160,1,HTTP Request Create a character,201,Created,Thread Group 1-80,text,true,,277,222,3,3,http://localhost:3001/character,1,0,0
+1763806991161,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-79,text,false,,273,184,3,3,http://localhost:3001/character/102,1,0,0
+1763806991161,1,HTTP Request Change a character,200,OK,Thread Group 1-80,text,true,,273,227,3,3,http://localhost:3001/character/2,1,0,0
+1763806991162,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-80,text,false,,273,184,2,2,http://localhost:3001/character/102,4,0,0
+1763806991160,9,HTTP Request Get characters,200,OK,Thread Group 1-81,text,true,,306145,159,2,2,http://localhost:3001/characters,6,0,1
+1763806991169,2,HTTP Request Get character by id,200,OK,Thread Group 1-81,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991171,1,HTTP Request Create a character,201,Created,Thread Group 1-81,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991172,3,HTTP Request Change a character,200,OK,Thread Group 1-81,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991175,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-81,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806991169,12,HTTP Request Get characters,200,OK,Thread Group 1-82,text,true,,306183,159,2,2,http://localhost:3001/characters,6,0,2
+1763806991181,2,HTTP Request Get character by id,200,OK,Thread Group 1-82,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991183,3,HTTP Request Create a character,201,Created,Thread Group 1-82,text,true,,277,222,2,2,http://localhost:3001/character,3,0,0
+1763806991186,2,HTTP Request Change a character,200,OK,Thread Group 1-82,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806991179,10,HTTP Request Get characters,200,OK,Thread Group 1-83,text,true,,306183,159,2,2,http://localhost:3001/characters,7,0,2
+1763806991188,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-82,text,false,,273,184,3,3,http://localhost:3001/character/102,2,0,0
+1763806991189,1,HTTP Request Get character by id,200,OK,Thread Group 1-83,text,true,,264,251,3,3,http://localhost:3001/character/1,1,0,0
+1763806991190,1,HTTP Request Create a character,201,Created,Thread Group 1-83,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991192,0,HTTP Request Change a character,200,OK,Thread Group 1-83,text,true,,273,227,2,2,http://localhost:3001/character/2,0,0,0
+1763806991193,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-83,text,false,,273,184,2,2,http://localhost:3001/character/102,3,0,0
+1763806991190,9,HTTP Request Get characters,200,OK,Thread Group 1-84,text,true,,306259,159,1,1,http://localhost:3001/characters,6,0,2
+1763806991199,2,HTTP Request Get character by id,200,OK,Thread Group 1-84,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991201,1,HTTP Request Create a character,201,Created,Thread Group 1-84,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991202,2,HTTP Request Change a character,200,OK,Thread Group 1-84,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806991204,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-84,text,false,,273,184,2,2,http://localhost:3001/character/102,4,0,0
+1763806991200,10,HTTP Request Get characters,200,OK,Thread Group 1-85,text,true,,306297,159,2,2,http://localhost:3001/characters,7,0,2
+1763806991211,1,HTTP Request Get character by id,200,OK,Thread Group 1-85,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991212,4,HTTP Request Create a character,201,Created,Thread Group 1-85,text,true,,277,222,2,2,http://localhost:3001/character,4,0,0
+1763806991216,1,HTTP Request Change a character,200,OK,Thread Group 1-85,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991210,9,HTTP Request Get characters,200,OK,Thread Group 1-86,text,true,,306297,159,2,2,http://localhost:3001/characters,5,0,1
+1763806991218,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-85,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991219,1,HTTP Request Get character by id,200,OK,Thread Group 1-86,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991221,1,HTTP Request Create a character,201,Created,Thread Group 1-86,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991222,1,HTTP Request Change a character,200,OK,Thread Group 1-86,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991224,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-86,text,false,,273,184,2,2,http://localhost:3001/character/102,4,0,0
+1763806991220,11,HTTP Request Get characters,200,OK,Thread Group 1-87,text,true,,306373,159,2,2,http://localhost:3001/characters,7,0,2
+1763806991231,2,HTTP Request Get character by id,200,OK,Thread Group 1-87,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991234,4,HTTP Request Create a character,201,Created,Thread Group 1-87,text,true,,277,222,2,2,http://localhost:3001/character,4,0,0
+1763806991238,3,HTTP Request Change a character,200,OK,Thread Group 1-87,text,true,,273,227,3,3,http://localhost:3001/character/2,3,0,0
+1763806991230,13,HTTP Request Get characters,200,OK,Thread Group 1-88,text,true,,306373,159,3,3,http://localhost:3001/characters,7,0,2
+1763806991241,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-87,text,false,,273,184,3,3,http://localhost:3001/character/102,2,0,0
+1763806991243,4,HTTP Request Get character by id,200,OK,Thread Group 1-88,text,true,,264,251,2,2,http://localhost:3001/character/1,4,0,0
+1763806991247,2,HTTP Request Create a character,201,Created,Thread Group 1-88,text,true,,277,222,3,3,http://localhost:3001/character,2,0,0
+1763806991239,10,HTTP Request Get characters,200,OK,Thread Group 1-89,text,true,,306411,159,3,3,http://localhost:3001/characters,7,0,2
+1763806991249,1,HTTP Request Change a character,200,OK,Thread Group 1-88,text,true,,273,227,3,3,http://localhost:3001/character/2,1,0,0
+1763806991250,1,HTTP Request Get character by id,200,OK,Thread Group 1-89,text,true,,264,251,3,3,http://localhost:3001/character/1,1,0,0
+1763806991250,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-88,text,false,,273,184,3,3,http://localhost:3001/character/102,2,0,0
+1763806991251,2,HTTP Request Create a character,201,Created,Thread Group 1-89,text,true,,277,222,3,3,http://localhost:3001/character,2,0,0
+1763806991253,3,HTTP Request Change a character,200,OK,Thread Group 1-89,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991256,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-89,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806991249,10,HTTP Request Get characters,200,OK,Thread Group 1-90,text,true,,306487,159,1,1,http://localhost:3001/characters,7,0,2
+1763806991259,1,HTTP Request Get character by id,200,OK,Thread Group 1-90,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991260,1,HTTP Request Create a character,201,Created,Thread Group 1-90,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991261,1,HTTP Request Change a character,200,OK,Thread Group 1-90,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991262,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-90,text,false,,273,184,2,2,http://localhost:3001/character/102,4,0,0
+1763806991260,9,HTTP Request Get characters,200,OK,Thread Group 1-91,text,true,,306525,159,2,2,http://localhost:3001/characters,6,0,1
+1763806991270,1,HTTP Request Get character by id,200,OK,Thread Group 1-91,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991271,2,HTTP Request Create a character,201,Created,Thread Group 1-91,text,true,,277,222,2,2,http://localhost:3001/character,2,0,0
+1763806991273,3,HTTP Request Change a character,200,OK,Thread Group 1-91,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991276,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-91,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991269,10,HTTP Request Get characters,200,OK,Thread Group 1-92,text,true,,306563,159,2,2,http://localhost:3001/characters,7,0,2
+1763806991279,1,HTTP Request Get character by id,200,OK,Thread Group 1-92,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991280,1,HTTP Request Create a character,201,Created,Thread Group 1-92,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991282,1,HTTP Request Change a character,200,OK,Thread Group 1-92,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991283,4,HTTP Request Delete a character,404,Not Found,Thread Group 1-92,text,false,,273,184,2,2,http://localhost:3001/character/102,4,0,0
+1763806991280,10,HTTP Request Get characters,200,OK,Thread Group 1-93,text,true,,306601,159,2,2,http://localhost:3001/characters,7,0,1
+1763806991291,1,HTTP Request Get character by id,200,OK,Thread Group 1-93,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991292,3,HTTP Request Create a character,201,Created,Thread Group 1-93,text,true,,277,222,2,2,http://localhost:3001/character,3,0,0
+1763806991295,3,HTTP Request Change a character,200,OK,Thread Group 1-93,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991289,10,HTTP Request Get characters,200,OK,Thread Group 1-94,text,true,,306601,159,3,3,http://localhost:3001/characters,6,0,2
+1763806991298,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-93,text,false,,273,184,3,3,http://localhost:3001/character/102,2,0,0
+1763806991299,2,HTTP Request Get character by id,200,OK,Thread Group 1-94,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991301,1,HTTP Request Create a character,201,Created,Thread Group 1-94,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991302,3,HTTP Request Change a character,200,OK,Thread Group 1-94,text,true,,273,227,2,2,http://localhost:3001/character/2,3,0,0
+1763806991305,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-94,text,false,,273,184,2,2,http://localhost:3001/character/102,3,0,0
+1763806991299,9,HTTP Request Get characters,200,OK,Thread Group 1-95,text,true,,306677,159,1,1,http://localhost:3001/characters,6,0,1
+1763806991309,1,HTTP Request Get character by id,200,OK,Thread Group 1-95,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991310,1,HTTP Request Create a character,201,Created,Thread Group 1-95,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991311,1,HTTP Request Change a character,200,OK,Thread Group 1-95,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991312,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-95,text,false,,273,184,2,2,http://localhost:3001/character/102,3,0,0
+1763806991309,12,HTTP Request Get characters,200,OK,Thread Group 1-96,text,true,,306715,159,2,2,http://localhost:3001/characters,6,0,2
+1763806991321,1,HTTP Request Get character by id,200,OK,Thread Group 1-96,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991322,3,HTTP Request Create a character,201,Created,Thread Group 1-96,text,true,,277,222,2,2,http://localhost:3001/character,3,0,0
+1763806991325,1,HTTP Request Change a character,200,OK,Thread Group 1-96,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991326,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-96,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806991318,10,HTTP Request Get characters,200,OK,Thread Group 1-97,text,true,,306715,159,2,2,http://localhost:3001/characters,7,0,2
+1763806991328,1,HTTP Request Get character by id,200,OK,Thread Group 1-97,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991330,0,HTTP Request Create a character,201,Created,Thread Group 1-97,text,true,,277,222,2,2,http://localhost:3001/character,0,0,0
+1763806991330,2,HTTP Request Change a character,200,OK,Thread Group 1-97,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806991332,3,HTTP Request Delete a character,404,Not Found,Thread Group 1-97,text,false,,273,184,2,2,http://localhost:3001/character/102,3,0,0
+1763806991329,9,HTTP Request Get characters,200,OK,Thread Group 1-98,text,true,,306791,159,1,1,http://localhost:3001/characters,6,0,1
+1763806991338,1,HTTP Request Get character by id,200,OK,Thread Group 1-98,text,true,,264,251,2,2,http://localhost:3001/character/1,1,0,0
+1763806991339,1,HTTP Request Create a character,201,Created,Thread Group 1-98,text,true,,277,222,2,2,http://localhost:3001/character,1,0,0
+1763806991340,1,HTTP Request Change a character,200,OK,Thread Group 1-98,text,true,,273,227,2,2,http://localhost:3001/character/2,1,0,0
+1763806991341,2,HTTP Request Delete a character,404,Not Found,Thread Group 1-98,text,false,,273,184,2,2,http://localhost:3001/character/102,2,0,0
+1763806991340,11,HTTP Request Get characters,200,OK,Thread Group 1-99,text,true,,306829,159,2,2,http://localhost:3001/characters,7,0,1
+1763806991351,2,HTTP Request Get character by id,200,OK,Thread Group 1-99,text,true,,264,251,2,2,http://localhost:3001/character/1,2,0,0
+1763806991353,3,HTTP Request Create a character,201,Created,Thread Group 1-99,text,true,,277,222,2,2,http://localhost:3001/character,3,0,0
+1763806991356,2,HTTP Request Change a character,200,OK,Thread Group 1-99,text,true,,273,227,2,2,http://localhost:3001/character/2,2,0,0
+1763806991358,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-99,text,false,,273,184,2,2,http://localhost:3001/character/102,1,0,0
+1763806991349,12,HTTP Request Get characters,200,OK,Thread Group 1-100,text,true,,306829,159,1,1,http://localhost:3001/characters,7,0,2
+1763806991361,1,HTTP Request Get character by id,200,OK,Thread Group 1-100,text,true,,264,251,1,1,http://localhost:3001/character/1,1,0,0
+1763806991362,1,HTTP Request Create a character,201,Created,Thread Group 1-100,text,true,,277,222,1,1,http://localhost:3001/character,1,0,0
+1763806991363,1,HTTP Request Change a character,200,OK,Thread Group 1-100,text,true,,273,227,1,1,http://localhost:3001/character/2,1,0,0
+1763806991364,1,HTTP Request Delete a character,404,Not Found,Thread Group 1-100,text,false,,273,184,1,1,http://localhost:3001/character/102,1,0,0
